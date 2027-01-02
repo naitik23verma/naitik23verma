@@ -88,9 +88,9 @@ I mix AI with Python, full-stack with Next.js — and occasionally fix bugs just
     <td align="center"><b>🔴 Hard</b></td>
   </tr>
   <tr>
-    <td align="center"><!--RANKING-->86752<!--/RANKING--></td>
-    <td align="center"><!--TOTAL-->750<!--/TOTAL--></td>
-    <td align="center"><!--EASY-->249<!--/EASY--></td>
+    <td align="center"><!--RANKING-->86441<!--/RANKING--></td>
+    <td align="center"><!--TOTAL-->751<!--/TOTAL--></td>
+    <td align="center"><!--EASY-->250<!--/EASY--></td>
     <td align="center"><!--MEDIUM-->424<!--/MEDIUM--></td>
     <td align="center"><!--HARD-->77<!--/HARD--></td>
   </tr>
